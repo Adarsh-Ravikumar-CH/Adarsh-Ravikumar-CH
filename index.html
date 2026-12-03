@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,400&family=Inter:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=9" />
+<link rel="stylesheet" href="styles.css?v=10" />
 <script>
   // arriving back from the hackathons page: start behind the closed "screen" so it can open
   try {
@@ -124,16 +124,19 @@
           </div>
 
           <figure class="project-cover">
-            <img src="assets/img/drone-render.jpg" alt="Full CAD render of the quadcopter: propellers, landing legs, Jetson bay, two LIDARs and a camera gimbal" width="1185" height="737" />
+            <img src="assets/img/drone-render.jpg" alt="Full CAD render of the quadcopter: propellers, landing legs, Jetson bay, four LiDARs and a camera gimbal" width="1185" height="737" />
           </figure>
 
           <div class="project-info">
-            <p class="project-lede">I lead the mechanical design of a quadcopter that carries its own computer and sensors: a Pixhawk flight controller, an NVIDIA Jetson and two LIDARs. My job is the frame, and making everything fit on it.</p>
+            <div>
+              <p class="project-lede">I'm the mechanical lead on Xplore's student drone. I sized the motors, design the carbon-fibre frame and check it in Ansys, and fit every board and sensor on board.</p>
+              <p class="wip"><span class="wip-dot" aria-hidden="true"></span>Work in progress :) Plenty still to build, and much more to learn.</p>
+            </div>
             <dl class="facts">
-              <div><dt>Period</dt><dd>2026 – now</dd></div>
-              <div><dt>Role</dt><dd><strong class="red">Mechanical lead</strong></dd></div>
-              <div><dt>On board</dt><dd>Pixhawk 6X, NVIDIA Jetson, two LIDARs</dd></div>
-              <div><dt>Status</dt><dd>In development</dd></div>
+              <div><dt>Period</dt><dd>Sep 2026 – now</dd></div>
+              <div><dt>Role</dt><dd><strong class="red">Mechanical lead</strong>, Xplore</dd></div>
+              <div><dt>On board</dt><dd>Pixhawk 6X, NVIDIA Jetson, four Sony AS-DT1 LiDARs, gimbal depth camera</dd></div>
+              <div><dt>Numbers</dt><dd>2.2 kg take-off mass, 5.3:1 thrust-to-weight</dd></div>
             </dl>
           </div>
 
@@ -145,26 +148,27 @@
           <div class="project-details" id="drone-details" hidden>
             <ol class="points">
               <li>
-                <h4>The role</h4>
-                <p>As mechanical lead I'm responsible for the airframe: the central body, the arms, and the mounts for every board and sensor.</p>
+                <h4>Motors &amp; thrust</h4>
+                <p>I selected the motors for a 5.3:1 thrust-to-weight ratio at a 2.2&nbsp;kg take-off mass.</p>
               </li>
               <li>
                 <h4>The frame</h4>
-                <p>A compact central body holds the Jetson, with two LIDAR mounts at one end and four tube arms carrying the motors.</p>
+                <p>A carbon-fibre frame, validated with a modal analysis in Ansys so its natural frequencies stay clear of the propellers' excitation range.</p>
               </li>
               <li>
-                <h4>Prototyping the layout</h4>
-                <p>Before committing to the final plates, we laser-cut test plates and laid the electronics out on them to check spacing, mounting holes and cable runs.</p>
+                <h4>Electronics &amp; sensors</h4>
+                <p>Everything has to fit and be integrated: a Pixhawk 6X flight controller, an NVIDIA Jetson, four Sony AS-DT1 LiDARs and a gimbal depth camera.</p>
               </li>
               <li>
-                <h4>Power &amp; electronics</h4>
-                <p>Two batteries feed a power board, which supplies a 4-in-1 ESC for the four motors and a regulated supply for the flight controller and computer. The frame has to give each of them a place and keep the wiring short.</p>
+                <h4>Machining</h4>
+                <p>I machine the aluminium parts myself, milling and turning them from my own GD&amp;T drawings.</p>
               </li>
             </ol>
 
             <div class="gallery">
-              <figure><button class="gallery-item" type="button"><img src="assets/img/drone-render.jpg" alt="Full CAD render of the quadcopter with propellers, landing legs, LIDARs and a camera gimbal" loading="lazy" /></button><figcaption>Full drone render</figcaption></figure>
-              <figure><button class="gallery-item" type="button"><img src="assets/img/drone-2.jpg" alt="CAD model of the drone frame with a Jetson bay, two LIDAR mounts and four tube arms" loading="lazy" /></button><figcaption>Frame CAD: Jetson bay, LIDAR mounts, four arms</figcaption></figure>
+              <figure><button class="gallery-item" type="button"><img src="assets/img/drone-render.jpg" alt="Full CAD render of the quadcopter with propellers, landing legs, LiDARs and a camera gimbal" loading="lazy" /></button><figcaption>Full drone render</figcaption></figure>
+              <figure><button class="gallery-item" type="button"><img src="assets/img/drone-front.jpg" alt="Front view CAD render of the quadcopter: the LiDARs, the camera gimbal and the landing legs" loading="lazy" /></button><figcaption>Front view</figcaption></figure>
+              <figure><button class="gallery-item" type="button"><img src="assets/img/drone-modal.jpg" alt="Ansys modal analysis of a frame plate: total deformation of the mode at 401.6 Hz, colour-mapped from blue to red" loading="lazy" /></button><figcaption>Modal analysis of the frame (Ansys, 401.6 Hz mode)</figcaption></figure>
               <figure><button class="gallery-item" type="button"><img src="assets/img/drone-4.jpg" alt="Technical drawing of the drone arm shaft support next to the machined aluminium part, callipers and tooling" loading="lazy" /></button><figcaption>Arm shaft support: drawing and machined part</figcaption></figure>
               <figure><button class="gallery-item" type="button"><img src="assets/img/drone-5.jpg" alt="Aluminium profile clamped in a band saw, with coolant on the bed" loading="lazy" /></button><figcaption>Cutting aluminium stock on the band saw</figcaption></figure>
               <figure><button class="gallery-item" type="button"><img src="assets/img/drone-6.jpg" alt="Two Fehlmann milling machines in the workshop" loading="lazy" /></button><figcaption>The workshop's milling machines</figcaption></figure>

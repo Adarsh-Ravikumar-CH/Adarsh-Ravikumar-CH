@@ -305,6 +305,24 @@ p { margin: 0; }
 
 .project-lede strong { font-weight: 600; }
 
+.wip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  font-size: .92rem;
+  color: var(--grey);
+}
+
+.wip-dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 0 4px rgba(227, 6, 19, .14);
+}
+
 .facts { margin: 0; }
 
 .facts div {
