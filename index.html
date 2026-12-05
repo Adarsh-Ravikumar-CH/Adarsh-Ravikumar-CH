@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Adarsh Ravikumar — Mechanical Engineering, EPFL</title>
-<meta name="description" content="Portfolio of Adarsh Ravikumar, Mechanical Engineering student at EPFL. Drone, Mars rover, squash ball launcher, hackathons, theatre and more." />
+<meta name="description" content="Adarsh Ravikumar, third-year Mechanical Engineering student at EPFL looking for a mechanical engineering internship. Drone, Mars rover, squash ball launcher and hackathon projects." />
 <link rel="canonical" href="https://adarsh-ravikumar-ch.github.io/Adarsh-Ravikumar-CH/" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png" />
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Adarsh Ravikumar" />
 <meta property="og:title" content="Adarsh Ravikumar — Mechanical Engineering, EPFL" />
-<meta property="og:description" content="Mechanical Engineering student at EPFL. Drone, Mars rover, a 110 km/h squash ball launcher, hackathons and theatre." />
+<meta property="og:description" content="Mechanical Engineering student at EPFL looking for a mechanical engineering internship. Drone, Mars rover, a 110 km/h squash ball launcher and hackathon wins." />
 <meta property="og:url" content="https://adarsh-ravikumar-ch.github.io/Adarsh-Ravikumar-CH/" />
 <meta property="og:image" content="https://adarsh-ravikumar-ch.github.io/Adarsh-Ravikumar-CH/assets/og/main.png" />
 <meta property="og:image:width" content="1200" />
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,400&family=Inter:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=10" />
+<link rel="stylesheet" href="styles.css?v=11" />
 <script>
   // arriving back from the hackathons page: start behind the closed "screen" so it can open
   try {
@@ -53,12 +53,12 @@
     <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true"></span>Adarsh Ravikumar</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="hackathons.html" data-section="#hackathons" data-crt-link>Hackathons</a>
-      <a href="acting.html" data-section="#acting" data-stage-link>Acting</a>
       <a href="#skills">Skills</a>
-      <a href="#more">More about me</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#about">About</a>
+      <a href="acting.html" data-section="#acting" data-stage-link>Acting</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -71,45 +71,50 @@
     <div class="container">
       <p class="eyebrow">Portfolio <span class="red">/</span> 2026</p>
       <h1 class="hero-name">Adarsh<br />Ravikumar<span class="red">.</span></h1>
+      <p class="hero-statement">Third-year Mechanical Engineering student at EPFL, looking for a <strong>mechanical engineering internship</strong>. I design and build UAVs and robots end to end: sizing the motors, designing the mechanisms and frames, and machining the parts.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:adarshravikumar@yahoo.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/adarsh-ravikumar-ch" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-quiet" href="#projects">See projects ↓</a>
+      </div>
       <div class="hero-meta">
         <div>
           <span class="label">Studying</span>
-          <span>BSc Mechanical Engineering, 3rd year</span>
-        </div>
-        <div>
-          <span class="label">School</span>
-          <span>EPFL, Lausanne</span>
+          <span>BSc Mechanical Engineering, 3rd year, EPFL</span>
         </div>
         <div>
           <span class="label">Currently</span>
-          <span>Mechanical drone lead</span>
+          <span>Mechanical Lead, Xplore drone</span>
+        </div>
+        <div>
+          <span class="label">Looking for</span>
+          <span>Mechanical engineering internship</span>
         </div>
         <div>
           <span class="label">Interests</span>
-          <span>Mechanical design, robotics, Computer vision</span>
+          <span>Mechanical design, robotics, computer vision</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 01 ABOUT -->
-  <section class="section" id="about">
-    <div class="container grid">
-      <header class="section-head">
-        <span class="section-num">01</span>
-        <h2>About</h2>
-      </header>
-      <div class="section-body">
-        <p class="about-text">Hi, I'm Adarsh a Swiss student studying Mechanical Engineering at EPFL, fueled by banana bread, curiosity, and a genuine love for anything involving gears, wires, or a good engineering puzzle. When I'm not deep in lecture notes or problem sets, you'll usually find me tinkering with a new project or convincing myself that “just one more design iteration” is a perfectly reasonable use of time. Welcome to my portfolio.</p>
-      </div>
+  <!-- HIGHLIGHTS -->
+  <section class="highlights" aria-label="Highlights">
+    <div class="container">
+      <ul class="highlight-list">
+        <li><a href="#drone"><span class="hl-num">5.3:1</span><span class="hl-text">Thrust-to-weight on the student drone I'm mechanical lead for</span></a></li>
+        <li><a href="#rover"><span class="hl-num">1&nbsp;m</span><span class="hl-text">5-DOF sample-collection arm I designed for a Mars rover</span></a></li>
+        <li><a href="#squash"><span class="hl-num">110&nbsp;km/h</span><span class="hl-text">Squash balls fired by a hand-cranked launcher, no motor</span></a></li>
+        <li><a href="#hackathons"><span class="hl-num">1st of 12</span><span class="hl-text">Most Innovative Idea, PeaceTech Hackathon (EPFL × UN Women)</span></a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- 02 PROJECTS -->
+  <!-- 01 PROJECTS -->
   <section class="section" id="projects">
     <div class="container grid">
       <header class="section-head">
-        <span class="section-num">02</span>
+        <span class="section-num">01</span>
         <h2>Projects</h2>
       </header>
 
@@ -118,7 +123,7 @@
         <!-- Drone -->
         <article class="project" id="drone">
           <div class="project-title-row">
-            <span class="project-index">02.1</span>
+            <span class="project-index">01.1</span>
             <h3>Drone</h3>
             <span class="project-year">2026–now</span>
           </div>
@@ -129,14 +134,15 @@
 
           <div class="project-info">
             <div>
-              <p class="project-lede">I'm the mechanical lead on Xplore's student drone. I sized the motors, design the carbon-fibre frame and check it in Ansys, and fit every board and sensor on board.</p>
+              <p class="project-lede">Mechanical lead on Xplore's student drone: sizing the motors, designing the carbon-fibre frame and running its modal analysis in Ansys Mechanical, and integrating all the avionics and sensors.</p>
               <p class="wip"><span class="wip-dot" aria-hidden="true"></span>Work in progress :) Plenty still to build, and much more to learn.</p>
             </div>
             <dl class="facts">
-              <div><dt>Period</dt><dd>Sep 2026 – now</dd></div>
               <div><dt>Role</dt><dd><strong class="red">Mechanical lead</strong>, Xplore</dd></div>
+              <div><dt>Key numbers</dt><dd>5.3:1 thrust-to-weight, 2.2 kg take-off mass</dd></div>
               <div><dt>On board</dt><dd>Pixhawk 6X, NVIDIA Jetson, four Sony AS-DT1 LiDARs, gimbal depth camera</dd></div>
-              <div><dt>Numbers</dt><dd>2.2 kg take-off mass, 5.3:1 thrust-to-weight</dd></div>
+              <div><dt>Tools</dt><dd>Ansys (modal analysis), carbon fibre, GD&amp;T, CNC milling &amp; turning</dd></div>
+              <div><dt>Period</dt><dd>Sep 2026 – now</dd></div>
             </dl>
           </div>
 
@@ -182,7 +188,7 @@
         <!-- Mars Rover -->
         <article class="project" id="rover">
           <div class="project-title-row">
-            <span class="project-index">02.2</span>
+            <span class="project-index">01.2</span>
             <h3>Mars Rover</h3>
             <span class="project-year">2025–26</span>
           </div>
@@ -192,12 +198,13 @@
           </figure>
 
           <div class="project-info">
-            <p class="project-lede">A student-built Mars rover for the XRC competition. It had to find its own way, climb over rocks and handle slopes, then pick up samples with its own arm. We took it from blank page to competition day.</p>
+            <p class="project-lede">Built a Mars rover for the XRC competition in a team of four. Capable of driving autonomously, climbing rocks and slopes, and collecting samples with its own arm. Designed the whole system end to end.</p>
             <dl class="facts">
+              <div><dt>Role</dt><dd><strong class="red">Drive motors, suspension &amp; arm</strong>, team of four</dd></div>
+              <div><dt>Key numbers</dt><dd>1 m, 5-DOF servo-driven arm</dd></div>
+              <div><dt>Highlights</dt><dd>Rocker-bogie suspension, flexible gripper</dd></div>
+              <div><dt>Tools</dt><dd>Fusion 360, 3D printing, laser cutting, welding, soldering</dd></div>
               <div><dt>Period</dt><dd>Oct 2025 – May 2026</dd></div>
-              <div><dt>Context</dt><dd>XRC competition team</dd></div>
-              <div><dt>Highlights</dt><dd>Rocker-bogie suspension, 5-axis arm</dd></div>
-              <div><dt>Tools</dt><dd>Fusion 360, 3D printing, laser cutting, welding</dd></div>
             </dl>
           </div>
 
@@ -210,23 +217,23 @@
             <ol class="points">
               <li>
                 <h4>The brief</h4>
-                <p>A multidisciplinary team, one rover. It had to navigate autonomously, get over obstacles and hold its own on steep inclines. I co-designed it from the first concept to the prototype we took to competition.</p>
+                <p>A team of four, one rover. It had to navigate autonomously, get over obstacles and hold its own on steep inclines. I co-designed it from the first concept to the prototype we took to competition.</p>
               </li>
               <li>
                 <h4>Drivetrain &amp; wheels</h4>
-                <p>I worked out motor torque, speed and power against obstacle size, approach angle and slope, so we knew the drivetrain would cope before anything was built. The tyres are custom PTU, iterated through several tread designs to balance stiffness and grip on rocky ground.</p>
+                <p>I sized the drive motors (torque, speed and power) against obstacle size, approach angle and slope, so we knew the drivetrain would cope before anything was built. The tyres are custom PTU, iterated through several tread designs to balance stiffness and grip on rocky ground.</p>
               </li>
               <li>
                 <h4>Suspension</h4>
-                <p>A rocker-bogie differential keeps every wheel on the ground when one side climbs, so the rover stays stable over uneven terrain.</p>
+                <p>I designed the rocker-bogie suspension around those motors. Its differential keeps every wheel on the ground when one side climbs, so the rover stays stable over uneven terrain.</p>
               </li>
               <li>
                 <h4>The arm</h4>
-                <p>A 5-axis arm for collecting and handling samples. I covered the kinematics, picked the actuators and designed the mechanism.</p>
+                <p>A 1&nbsp;m, 5-DOF servo-driven arm for collecting samples. I derived its kinematics, sized the servos for the torque at full extension, and developed a flexible gripper for soft, irregular objects.</p>
               </li>
               <li>
                 <h4>Chassis</h4>
-                <p>Designed together with the electrical and software teams. The LIDAR, sensors and computer each needed a proper home, and the layout had to work for everyone.</p>
+                <p>Designed together with the electrical and software teams. The LiDAR, sensors and computer each needed a proper home, and the layout had to work for everyone.</p>
               </li>
               <li>
                 <h4>Making it real</h4>
@@ -247,7 +254,7 @@
         <!-- Squash Ball Launcher -->
         <article class="project" id="squash">
           <div class="project-title-row">
-            <span class="project-index">02.3</span>
+            <span class="project-index">01.3</span>
             <h3>Squash Ball Launcher</h3>
             <span class="project-year">2025</span>
           </div>
@@ -259,10 +266,11 @@
           <div class="project-info">
             <p class="project-lede">No motor and no battery. You turn a crank, a gear train stores the energy, and the machine fires squash balls at up to <strong class="red">110&nbsp;km/h</strong>.</p>
             <dl class="facts">
-              <div><dt>Period</dt><dd>Feb – Jun 2025</dd></div>
+              <div><dt>Role</dt><dd><strong class="red">Gear train design</strong>, calculations &amp; drawings</dd></div>
+              <div><dt>Key numbers</dt><dd>110 km/h, fully mechanical</dd></div>
+              <div><dt>Tools</dt><dd>CATIA, GD&amp;T, CNC milling &amp; turning</dd></div>
               <div><dt>Context</dt><dd>EPFL semester project</dd></div>
-              <div><dt>Top speed</dt><dd>110 km/h, fully mechanical</dd></div>
-              <div><dt>Tools</dt><dd>CATIA, CNC milling &amp; turning, GD&amp;T</dd></div>
+              <div><dt>Period</dt><dd>Feb – Jun 2025</dd></div>
             </dl>
           </div>
 
@@ -317,15 +325,30 @@
     </div>
   </section>
 
-  <!-- 03 HACKATHONS -->
+  <!-- 02 HACKATHONS -->
   <section class="section" id="hackathons">
     <div class="container grid">
       <header class="section-head">
-        <span class="section-num">03</span>
+        <span class="section-num">02</span>
         <h2>Hackathons</h2>
       </header>
       <div class="section-body">
-        <p class="hack-intro">Short deadlines, a team and something working by the end. The full log lives on its own screen.</p>
+        <ul class="wins">
+          <li>
+            <span class="win-badge">Most Innovative Idea · 1st of 12</span>
+            <h3>Kalasag</h3>
+            <p class="win-meta">PeaceTech Hackathon, EPFL × UN Women · Sep 2026</p>
+            <p>I built the companion website for a tool that flags gendered disinformation against women leaders.</p>
+          </li>
+          <li>
+            <span class="win-badge win-badge--plain">Robotics</span>
+            <h3>Medicine Buddy</h3>
+            <p class="win-meta">Robotics Carnival, Leukerbad · Nov 2026</p>
+            <p>A voice-first home assistant from two robots: a Reachy Mini for reminders, and a camera-guided arm that picks up the right medicine.</p>
+          </li>
+        </ul>
+
+        <p class="hack-intro">The full log, with photos and demos, lives on its own screen.</p>
 
         <a class="crt-door" href="hackathons.html" data-crt-link aria-label="Open the hackathon log">
           <span class="crt-door-screen">
@@ -338,11 +361,108 @@
     </div>
   </section>
 
-  <!-- 04 ACTING -->
-  <section class="section" id="acting">
+  <!-- 03 SKILLS -->
+  <section class="section" id="skills">
+    <div class="container grid">
+      <header class="section-head">
+        <span class="section-num">03</span>
+        <h2>Skills</h2>
+      </header>
+      <div class="section-body">
+        <div class="skills">
+          <div>
+            <h3>Mechanical design</h3>
+            <ul><li>CATIA</li><li>Fusion 360</li><li>GD&amp;T</li><li>Ansys (modal analysis)</li><li>FEM</li><li>Kinematics</li><li>Motor &amp; servo sizing</li></ul>
+          </div>
+          <div>
+            <h3>Prototyping</h3>
+            <ul><li>3D printing</li><li>Laser cutting</li><li>Welding</li><li>Soldering</li><li>CNC milling &amp; turning</li><li>Composites</li></ul>
+          </div>
+          <div>
+            <h3>Programming</h3>
+            <ul><li>Python</li><li>C</li><li>MATLAB</li><li>LabVIEW</li><li>LaTeX</li></ul>
+          </div>
+          <div>
+            <h3>Electronics &amp; controls</h3>
+            <ul><li>ESP32</li><li>Sensors</li><li>PID analysis</li><li>Control systems</li></ul>
+          </div>
+          <div>
+            <h3>People</h3>
+            <ul><li>Leadership</li><li>Negotiation</li><li>Public speaking</li><li>Cross-functional teams</li></ul>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul><li>English (native)</li><li>French (native)</li><li>Tamil (native)</li><li>German (B2)</li></ul>
+          </div>
+        </div>
+
+        <div class="education">
+          <span class="label">Education</span>
+          <p><strong>EPFL</strong> — BSc Mechanical Engineering</p>
+          <span class="education-date">Sep 2024 – Jun 2027</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 LEADERSHIP -->
+  <section class="section" id="leadership">
     <div class="container grid">
       <header class="section-head">
         <span class="section-num">04</span>
+        <h2>Leadership</h2>
+      </header>
+      <div class="section-body">
+        <article class="role">
+          <div class="role-head">
+            <h3>Vice-Head of Partnerships</h3>
+            <span class="role-date">Feb 2026 – now</span>
+          </div>
+          <p class="role-org">EPFL AI Team · previously Partnerships Associate</p>
+          <p class="role-result"><span class="red">35K</span> sponsorship deal secured with Brevan Howard.</p>
+          <p>I handle partnerships for the EPFL AI Team. I find companies that care about what we build, pitch to them, negotiate sponsorship terms and keep those relationships going.</p>
+          <p>A lot of the job is turning what our technical leads need into something a partner actually wants to back, whether that's funding, hardware or both.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ABOUT -->
+  <section class="section" id="about">
+    <div class="container grid">
+      <header class="section-head">
+        <span class="section-num">05</span>
+        <h2>About</h2>
+      </header>
+      <div class="section-body">
+        <p class="about-text">Hi, I'm Adarsh, a Swiss student studying Mechanical Engineering at EPFL, fueled by banana bread, curiosity, and a genuine love for anything involving gears, wires, or a good engineering puzzle. When I'm not deep in lecture notes or problem sets, you'll usually find me tinkering with a new project or convincing myself that “just one more design iteration” is a perfectly reasonable use of time. Welcome to my portfolio.</p>
+
+        <div class="about-more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-panel">
+            <span>Want to know more about me?</span>
+            <span class="toggle-icon is-large" aria-hidden="true"></span>
+          </button>
+          <p class="more-hint">Cricket, and more on the way.</p>
+
+          <div class="personal" id="more-panel" hidden>
+            <article>
+              <span class="personal-num">05.1</span>
+              <h3>Cricket</h3>
+              <p class="personal-meta">Off the clock</p>
+              <!-- write your cricket story here -->
+              <p>More on this soon.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 ACTING -->
+  <section class="section" id="acting">
+    <div class="container grid">
+      <header class="section-head">
+        <span class="section-num">06</span>
         <h2>Acting</h2>
       </header>
       <div class="section-body">
@@ -362,76 +482,6 @@
     </div>
   </section>
 
-  <!-- 05 SKILLS -->
-  <section class="section" id="skills">
-    <div class="container grid">
-      <header class="section-head">
-        <span class="section-num">05</span>
-        <h2>Skills</h2>
-      </header>
-      <div class="section-body">
-        <div class="skills">
-          <div>
-            <h3>Design &amp; simulation</h3>
-            <ul><li>CATIA</li><li>Fusion 360</li></ul>
-          </div>
-          <div>
-            <h3>Manufacturing</h3>
-            <ul><li>3D printing</li><li>Laser cutting</li><li>Welding</li></ul>
-          </div>
-          <div>
-            <h3>Programming</h3>
-            <ul><li>Python</li><li>C</li><li>MATLAB</li><li>LaTeX</li></ul>
-          </div>
-          <div>
-            <h3>People</h3>
-            <ul><li>Leadership</li><li>Negotiation</li><li>Public speaking</li><li>Cross-functional teams</li></ul>
-          </div>
-        </div>
-
-        <div class="education">
-          <span class="label">Education</span>
-          <p><strong>EPFL</strong> — BSc Mechanical Engineering</p>
-          <span class="education-date">Sep 2024 – Jun 2027</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 MORE ABOUT ME -->
-  <section class="section" id="more">
-    <div class="container grid">
-      <header class="section-head">
-        <span class="section-num">06</span>
-        <h2>More about me</h2>
-      </header>
-      <div class="section-body">
-        <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-panel">
-          <span>Want to know more about me?</span>
-          <span class="toggle-icon is-large" aria-hidden="true"></span>
-        </button>
-        <p class="more-hint">Partnerships and cricket.</p>
-
-        <div class="personal" id="more-panel" hidden>
-          <article>
-            <span class="personal-num">06.1</span>
-            <h3>Partnerships</h3>
-            <p class="personal-meta">EPFL AI Team · Feb 2026 – now</p>
-            <p>I handle partnerships for the EPFL AI Team. I find companies that care about what we build, pitch to them, negotiate sponsorship terms and keep those relationships going.</p>
-            <p>A lot of the job is turning what our technical leads need into something a partner actually wants to back, whether that's funding, hardware or both.</p>
-          </article>
-          <article>
-            <span class="personal-num">06.2</span>
-            <h3>Cricket</h3>
-            <p class="personal-meta">Off the clock</p>
-            <!-- write your cricket story here -->
-            <p>More on this soon.</p>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- 07 CONTACT -->
   <section class="section" id="contact">
     <div class="container grid">
@@ -440,10 +490,11 @@
         <h2>Contact</h2>
       </header>
       <div class="section-body">
-        <p class="contact-intro">Open to internships, projects and a good engineering conversation.</p>
+        <p class="contact-intro">Looking for a mechanical engineering internship, and always up for a good engineering conversation. Email is the quickest way to reach me.</p>
         <a class="contact-email" href="mailto:adarshravikumar@yahoo.com">adarshravikumar@yahoo.com</a>
         <dl class="contact-list">
-          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/adarsh-ravikumar-80130035a" target="_blank" rel="noopener">adarsh-ravikumar ↗</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/adarsh-ravikumar-ch" target="_blank" rel="noopener">adarsh-ravikumar-ch ↗</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/Adarsh-Ravikumar-CH" target="_blank" rel="noopener">Adarsh-Ravikumar-CH ↗</a></dd></div>
           <div><dt>Location</dt><dd>Lausanne, Switzerland</dd></div>
         </dl>
       </div>
